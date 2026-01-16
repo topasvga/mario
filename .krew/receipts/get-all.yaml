@@ -1,0 +1,62 @@
+apiVersion: krew.googlecontainertools.github.com/v1alpha2
+kind: Plugin
+metadata:
+  creationTimestamp: "2026-01-16T01:44:01Z"
+  name: get-all
+spec:
+  description: |
+    Like 'kubectl get all', but get _really_ all resources
+
+    For a complete overview of all resources in a kubernetes cluster,
+    `kubectl get all --all-namespaces`
+    is not enough, because it simply does not show everything. This helper
+    lists _really_ all resources on the cluster.
+
+    More on https://github.com/stackitcloud/kubectl-get-all/blob/main/doc/USAGE.md
+  homepage: https://github.com/stackitcloud/kubectl-get-all
+  platforms:
+  - bin: get-all
+    files: null
+    selector:
+      matchLabels:
+        arch: amd64
+        os: linux
+    sha256: e51d7a57c2b24bd135ab597f3eddac1b1277c078703997e13f9cebe31b865229
+    uri: https://github.com/stackitcloud/kubectl-get-all/releases/download/v1.4.2/get-all_v1.4.2_linux_amd64.tar.gz
+  - bin: get-all
+    files: null
+    selector:
+      matchLabels:
+        arch: arm64
+        os: linux
+    sha256: f1e5b5c9b87e90ee0ddaab3846e43dbce63c3b8e1d2757492404bc0a31ec8414
+    uri: https://github.com/stackitcloud/kubectl-get-all/releases/download/v1.4.2/get-all_v1.4.2_linux_arm64.tar.gz
+  - bin: get-all
+    files: null
+    selector:
+      matchLabels:
+        arch: amd64
+        os: darwin
+    sha256: 47a2538096e42e5cf8ff90ea3a7132003c5519bee170eadbaa8841e9075e2462
+    uri: https://github.com/stackitcloud/kubectl-get-all/releases/download/v1.4.2/get-all_v1.4.2_darwin_amd64.tar.gz
+  - bin: get-all
+    files: null
+    selector:
+      matchLabels:
+        arch: arm64
+        os: darwin
+    sha256: 9730c446610d5767631526c25d95e4d27ce56cf2b2b4ffb7f68afee5fad97734
+    uri: https://github.com/stackitcloud/kubectl-get-all/releases/download/v1.4.2/get-all_v1.4.2_darwin_arm64.tar.gz
+  - bin: get-all.exe
+    files: null
+    selector:
+      matchLabels:
+        arch: amd64
+        os: windows
+    sha256: 94a724896f757e13c578fbd7c10b505eeed11ee26cfc38c7130818eae8483209
+    uri: https://github.com/stackitcloud/kubectl-get-all/releases/download/v1.4.2/get-all_v1.4.2_windows_amd64.zip
+  shortDescription: Like `kubectl get all` but **really** everything
+  version: v1.4.2
+status:
+  source:
+    name: default
